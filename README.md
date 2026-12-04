@@ -73,3 +73,26 @@
 | HW4-3 | 77.10% | 0.7425 |
 
 三個模型的測試準確率依序提高，其中 HW4-3 的準確率最高，但訓練後期仍有過度擬合的情況。
+
+## Homework 5
+
+- 主題：IMDb 電影影評情意分析（LSTM）
+- 資料集：IMDb，訓練及測試資料各 25,000 筆
+
+### HW5-1
+
+- 檔案：`hw5-1.ipynb`
+- 網路結構：Embedding → LSTM → Dense
+- Loss：Binary Crossentropy
+- Optimizer：Adam
+- 訓練次數：10 epochs
+- 測試資料準確率：約 84.07%
+- 儲存模型架構、權重及 Tokenizer
+
+### HW5-2
+
+- 檔案：`hw5-2.ipynb`
+- 使用 HW5-1 訓練完成的模型
+- 建立 `predict_review()` 函數
+- 三則 IMDb 影評測試皆分類正確
+- 使用 Gradio 建立情意分析互動介面
